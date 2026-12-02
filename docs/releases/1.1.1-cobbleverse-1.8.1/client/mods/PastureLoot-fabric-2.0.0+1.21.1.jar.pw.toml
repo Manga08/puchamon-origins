@@ -1,0 +1,8 @@
+name = "PastureLoot-fabric-2.0.0+1.21.1.jar"
+filename = "PastureLoot-fabric-2.0.0+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XP2jcAo0/versions/x663ZkHQ/PastureLoot-fabric-2.0.0%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "e99f9cea621371b1473f0bb4dbe4163c8b5df4f7e37dbb8362b83645b995f481"

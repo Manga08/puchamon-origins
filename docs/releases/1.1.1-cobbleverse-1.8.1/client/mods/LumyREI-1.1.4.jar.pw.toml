@@ -1,0 +1,8 @@
+name = "LumyREI-1.1.4.jar"
+filename = "LumyREI-1.1.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVADf9wU/versions/XOrbQtEb/LumyREI-1.1.4.jar"
+hash-format = "sha256"
+hash = "3c52bd541a5afaf1ffa8feb81e16971f1c5614ef8673df31afbb89be223d1940"

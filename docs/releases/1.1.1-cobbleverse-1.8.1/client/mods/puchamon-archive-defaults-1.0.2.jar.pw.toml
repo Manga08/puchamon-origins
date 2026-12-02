@@ -1,0 +1,8 @@
+name = "puchamon-archive-defaults-1.0.2.jar"
+filename = "puchamon-archive-defaults-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://manga08.github.io/puchamon-origins/releases/1.1.1-cobbleverse-1.8.1/blobs/833905cc787a0cedbe67182dc5bc089e0b4217f88398aa2749495e4a478e8244.jar"
+hash-format = "sha256"
+hash = "833905cc787a0cedbe67182dc5bc089e0b4217f88398aa2749495e4a478e8244"

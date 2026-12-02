@@ -1,0 +1,11 @@
+name = "Puchamon: Origins"
+author = "Puchamon"
+version = "1.1.1-cobbleverse-1.8.1"
+pack-format = "packwiz:1.1.0"
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "aae3413a2f92aac873e4170eb354b7ee51b80ec6e4b3469788be5886283e075c"
+[versions]
+minecraft = "1.21.1"
+fabric = "0.19.5"
